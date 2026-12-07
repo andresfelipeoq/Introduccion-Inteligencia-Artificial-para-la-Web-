@@ -2,6 +2,8 @@
 
 # Introducción a la Inteligencia Artificial para la Web
 
+https://andresfelipeoq.github.io/Introduccion-Inteligencia-Artificial-para-la-Web-/
+
 **Sitio web interactivo sobre conceptos de IA, servicios en la nube, chatbots y uso responsable, con ejemplos que se pueden manipular.**
 
 Docente: Ingeniero de Software Andrés Felipe Osorio Quintero
@@ -69,28 +71,4 @@ Proyecto construido con **HTML5**, **CSS3** y **JavaScript** puro, sin librería
 - **API del navegador:** `speechSynthesis` con `SpeechSynthesisUtterance` para la voz sintética y `setTimeout` para simular la respuesta del chatbot.
 - **Otros:** `setInterval`, `clearInterval`, `matchMedia` y una función `esc` que escapa caracteres especiales antes de insertar texto.
 
-## Estructura
 
-```text
-introduccion-ia-web/
-├── index.html     Estructura de la página
-├── styles.css     Estilos, variables y diseño responsive
-├── script.js      Contenido de los módulos y ejemplos interactivos
-└── README.md      Documentación
-```
-
-## Editar el contenido
-
-El texto está en la constante `C` de `script.js`. Cada tema tiene esta forma, y el último valor, opcional, es el nombre de un ejemplo interactivo definido en `DEMOS`:
-
-```js
-L("Nombre del tema", "Qué es", "Cómo se aplica", "Por qué importa hacia el futuro", "nombreDelEjemplo")
-```
-
----
-
-<div align="center">
-
-*La mejor IA para la web es la que ayuda sin dejar de rendir cuentas.*
-
-</div>
